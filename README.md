@@ -38,7 +38,7 @@ Possui experiência prática na construção de software, atuando desde a criaç
 
 ###  Projetos em Destaque
 
-** Sistema de Votação Virtual — Liga de Rap** *(Fullstack | Em Produção)*
+ Sistema de Votação Virtual — Liga de Rompimento (Fullstack | Em Produção)
 
 Sistema completo para gestão de votações com perfis de Administrador, Caixa, Urna e Fãs. 
 *   **Aplicação em Produção (Visão do Eleitor):** [Acesse o sistema rodando aqui](https://eleitor-votacao-roan.vercel.app/)
