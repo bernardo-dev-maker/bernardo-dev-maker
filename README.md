@@ -65,7 +65,7 @@ Dashboard financeiro interativo com gráficos dinâmicos. Front-end em Vue.js 3 
 
 ###  Como me encontrar
 <p align="left">
-  <a href="ttps://www.linkedin.com/in/bernardo-joaquim-domingos">
+  <a href="www.linkedin.com/in/bernardo-joaquim-domingos">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:bernardomingos2021@gmail.com">
