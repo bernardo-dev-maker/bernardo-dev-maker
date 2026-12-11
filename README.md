@@ -36,13 +36,30 @@ Possui experiência prática na construção de software, atuando desde a criaç
 
 ---
 
-###  Projetos em Destaque
+### 💻 Projetos em Destaque
 
- Sistema de Votação Virtual — Liga de Rompimento (Fullstack | Em Produção)
+**🗳️ Sistema de Votação Virtual — Liga de Rap** *(Fullstack | Em Produção)*
 
-Sistema completo para gestão de votações com perfis de Administrador, Caixa, Urna e Fãs. 
-*   **Aplicação em Produção (Visão do Eleitor):** [Acesse o sistema rodando aqui](https://eleitor-votacao-roan.vercel.app/)
-*   **Código Back-end:** [Repositório da API no GitHub](https://github.com/bernardo-dev-maker/votacao-api)
+Sistema completo para gestão de votações com perfis de Administrador, Caixa, Urna e Fãs.
+
+*   **Aplicação em Produção:** [Acesse o sistema rodando aqui](https://eleitor-votacao-roan.vercel.app/)
+*   **Visão Geral e Código:** [Repositório do Projeto Completo](https://github.com/bernardo-dev-maker/sistema-votacao-liga-rap)
+
+<br>
+
+**🛒 BalangaStore — E-commerce Fullstack** *(Fullstack)*
+
+Loja virtual completa com carrinho de compras, cadastro de usuários e integração de API. Back-end construído com C#, Entity Framework e ADO.NET (Stored Procedures).
+
+*   **Código do Projeto:** [Repositório do E-commerce](https://github.com/bernardo-dev-maker/EcommBanco)
+
+<br>
+
+**💰 Financial Aurora — Controle Financeiro Pessoal** *(Fullstack)*
+
+Dashboard financeiro interativo com gráficos dinâmicos. Front-end em Vue.js 3 e Back-end em C# / .NET com Dapper para alta performance em consultas SQL.
+
+*   **Código do Projeto:** [Repositório do Controle Financeiro](https://github.com/bernardo-dev-maker/FinanceDB)
 
 ---
 
