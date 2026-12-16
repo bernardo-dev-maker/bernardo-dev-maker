@@ -5,6 +5,8 @@ Bernardo Joaquim Domingos é um Desenvolvedor Fullstack Júnior focado no ecossi
 
 Possui experiência prática na construção de software, atuando desde a criação de interfaces responsivas até a integração de APIs e modelagem de bancos de dados relacionais. Seu portfólio inclui projetos em ambiente de produção real, com deploys realizados em plataformas de nuvem (Vercel e Railway).
 
+Atualmente, também está em transição para a área de RPA e Automação Inteligente, com projeto prático em UiPath integrando API REST, tratamento de exceções e lógica condicional.
+
 ---
 
 ###  Minhas Tecnologias
