@@ -34,6 +34,11 @@ Possui experiência prática na construção de software, atuando desde a criaç
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/railway/railway-original.svg" width="40" height="40" alt="Railway" title="Railway" style="background-color: white; border-radius: 50%;" />
 </p>
 
+**RPA & Automação:**
+<p align="left">
+  <img src="https://img.icons8.com/color/48/000000/robot-2.png" width="40" height="40" alt="RPA" title="RPA" />
+  <img src="https://img.icons8.com/color/48/000000/bot.png" width="40" height="40" alt="Automação" title="Automação" />
+</p>
 ---
 
 ### 💻 Projetos em Destaque
@@ -61,6 +66,10 @@ Dashboard financeiro interativo com gráficos dinâmicos. Front-end em Vue.js 3 
 
 *   **Código do Projeto:** [Repositório do Controle Financeiro](https://github.com/bernardo-dev-maker/FinanceDB)
 
+
+** RPA CEP Lookup — Automação com UiPath** *(RPA | Integração com API)*
+Robô RPA que consulta endereços a partir de um CEP usando a API pública ViaCEP, com validação de dados, tratamento de exceções e lógica condicional.
+*   **Código do Projeto:** [Repositório do RPA](https://github.com/bernardo-dev-maker/rpa-cep-lookupp)
 ---
 
 ###  Como me encontrar
