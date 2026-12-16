@@ -1,12 +1,7 @@
 # Olá, fala o Bernardo Joaquim Domingos 👋
-### Desenvolvedor Fullstack Júnior | C# .NET & Vue.js
+### Desenvolvedor (Fullstack / RPA) Júnior | C# .NET & Vue.js | 
 
-Bernardo Joaquim Domingos é um Desenvolvedor Fullstack Júnior focado no ecossistema .NET (C#) e Vue.js. Atualmente, cursa o 6º semestre de Engenharia de Computação na Unisagrado, unindo a base acadêmica à prática de mercado no desenvolvimento de aplicações web escaláveis.
-
-Possui experiência prática na construção de software, atuando desde a criação de interfaces responsivas até a integração de APIs e modelagem de bancos de dados relacionais. Seu portfólio inclui projetos em ambiente de produção real, com deploys realizados em plataformas de nuvem (Vercel e Railway).
-
-Atualmente, também está em transição para a área de RPA e Automação Inteligente, com projeto prático em UiPath integrando API REST, tratamento de exceções e lógica condicional.
-
+Desenvolvedor Fullstack com forte base prática e estudante de Engenharia de Computação (6º semestre). Experiência na criação de APIs RESTful em C# / .NET, integração com bancos de dados relacionais (SQL Server via Entity Framework e Dapper) e interfaces modernas com Vue.js. Vivência completa no ciclo de vida de software, incluindo deploy em nuvem (Vercel e Railway). Também possui projeto prático em RPA com UiPath, integrando API REST e tratamento de exceções. Busco minha primeira oportunidade como Desenvolvedor Júnior nas áreas de Desenvolvimento Fullstack e/ou Automação (RPA/IA) para aplicar meus conhecimentos técnicos e gerar valor para a equipe.
 ---
 
 ###  Minhas Tecnologias
